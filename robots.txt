@@ -1,0 +1,10 @@
+# 청년 주거·지원금 오늘의 요약 — robots.txt
+# 모든 검색엔진 및 광고 크롤러(Google AdSense 포함) 허용
+User-agent: *
+Allow: /
+
+# Google AdSense 크롤러 명시 허용 (광고 게재용)
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://insa101985-dev.github.io/sokun-s-room/sitemap.xml
