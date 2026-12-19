@@ -528,7 +528,7 @@
         var link = (i.links || [])[0];
         return [
           "<li>",
-            '<span class="pill cat" style="background:' + (i.category === "housing" ? "var(--housing-soft)" : i.category === "support" ? "var(--support-soft)" : "var(--finance-soft)") + ";color:' + (i.category === "housing" ? "var(--housing)" : i.category === "support" ? "var(--support)" : "var(--finance)") + '">' + esc(CAT_LABEL[i.category]) + "</span>",
+            '<span class="pill cat" style="background:' + (i.category === "housing" ? "var(--housing-soft)" : i.category === "support" ? "var(--support-soft)" : "var(--finance-soft)") + ";color:" + (i.category === "housing" ? "var(--housing)" : i.category === "support" ? "var(--support)" : "var(--finance)") + '">' + esc(CAT_LABEL[i.category]) + "</span>",
             '<span class="u-title">' + esc(i.title) + "</span>",
             '<span class="u-period">' + esc(i.applyPeriod || "") + "</span>",
             '<span class="pill dday' + (st.hot ? " hot" : "") + '">' + esc(st.ddayLabel || statusLabel(i, st)) + "</span>",
